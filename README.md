@@ -4,11 +4,11 @@ Git is a piece of software that keeps track of the entire history on the things 
 * It has a lot of advanced and sophisticated features for collaboration.
 * It is the actual version controled software.
 
-*** Git is different than Github. ***
+*Git is different than Github.*
 # Github
 Github is a webservice where yoy csn sign up and have an account connected to Git.
 
-*** Github is not the same as Git. ***
+*Github is not the same as Git.*
 
 # Repo
 A repo, repository, is like a project. 
