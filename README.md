@@ -15,8 +15,11 @@ Github is a webservice where yoy can sign up and have an account connected to Gi
 # Repo
 A repo, repository, is like a project. 
 * It can have multible files associated with it.
+* It is where you create your projects on Github.
 
 
 # Commit 
-
-
+Commit is like a save.
+* It saves the changes you make in your files.
+* If your changes not saved by pressing commit, then they wont be saved.
+* Pressing commit is important to not lose any new information added or changes made.
