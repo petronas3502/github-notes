@@ -9,6 +9,7 @@ Git is a piece of software that keeps track of the entire history on the things 
 Github is a webservice where yoy can sign up and have an account connected to Git.
 * It is where you have all your projects.
 * It is a webpage where you can create projects.
+* Git has version control on your projects.
 
 *Github is **not** the same as Git.*
 
